@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hassaan Gillani
 
-<!--
-**hassaangillani779/hassaangillani779** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**CS undergraduate · AI + Offensive Security · Islamabad, Pakistan**
 
-Here are some ideas to get you started:
+I'm building expertise at the intersection of AI and offensive security —
+writing low-level C++, progressing through OverTheWire Bandit, and working
+toward a Palantir-style AI cybersecurity intelligence company.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I document everything in public. Every lab, every concept, every milestone.
+
+---
+
+### Currently working on
+- C++ Arrays & Strings — security-oriented programs
+- OverTheWire Bandit — Level 13+
+- Systems programming fundamentals at NUML University
+
+### Tech & Tools
+`C++` `Linux` `Bash` `Git` `WSL2` `GDB (learning)` `x86 Assembly (upcoming)`
+
+### Repos worth looking at
+| Repo | What it is |
+|------|-----------|
+| [cpp-security-programs](https://github.com/hassaan-gillani/cpp-security-programs) | C++ programs written with a security mindset |
+| [University-cpp-Labs](https://github.com/hassaan-gillani/University-cpp-Labs) | NUML university lab submissions — clean, documented |
+| [gillani-x-ai](https://github.com/hassaan-gillani/gillani-x-ai) | Long-term AI + cybersecurity intelligence roadmap |
+
+### Find me
+[LinkedIn](https://linkedin.com/in/hassaan-gillani) · [Medium](https://medium.com/@hassaangillani792) · [@cyberops779](https://twitter.com/cyberops779)
